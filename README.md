@@ -5,6 +5,11 @@ behavior in AI assistant responses. It includes the final benchmark dataset,
 measure definitions, and scripts used for filtering, synthetic generation,
 evaluation, and analysis.
 
+## Links
+
+- Code: https://github.com/eudaimonia-bench/eudaimonia-bench
+- Data: https://huggingface.co/datasets/eudaimonia-bench/eudaimonia-bench
+
 ## Contents
 
 - `data/final_dataset.jsonl`: final benchmark dataset with 969 JSONL rows.
